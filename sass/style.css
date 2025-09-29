@@ -1,0 +1,39 @@
+.primary-btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: #3498db;
+  color: #fff;
+}
+
+.secondary-btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: #2ecc71;
+  color: #fff;
+}
+
+.card {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  width: 50%;
+  margin: 5px auto;
+  padding: 15px;
+}
+
+.image {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  width: 100%;
+}
+
+.button {
+  background-color: #3498db;
+  color: #fff;
+}
+.button:hover {
+  background-color: #2980b9;
+}/*# sourceMappingURL=style.css.map */

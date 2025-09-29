@@ -1,0 +1,48 @@
+@mixin button-style {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.primary-btn {
+    @include button-style;
+    background-color: #3498db;
+    color: #fff;
+}
+
+.secondary-btn {
+    @include button-style;
+    background-color: #2ecc71;
+    color: #fff;
+}
+
+@mixin box-shadow($color, $blur: 10px) {
+    box-shadow: 0 4px $blur $color;
+}
+
+.card {
+    @include box-shadow(rgba(0, 0, 0, 0.2), 20px);
+    width: 50%;
+    margin: 5px auto;
+    padding: 15px
+}
+
+
+.image {
+    @include box-shadow(rgba(0, 0, 0, 0.3));
+    width: 100%;
+}
+
+@mixin hover-effect($color) {
+    &:hover {
+        background-color: $color;
+    }
+}
+
+.button {
+    background-color: #3498db;
+    color: #fff;
+    @include hover-effect(#2980b9);
+}
