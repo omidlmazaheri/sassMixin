@@ -24,6 +24,11 @@
   margin: 5px auto;
   padding: 15px;
 }
+.card p {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
 
 .image {
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
